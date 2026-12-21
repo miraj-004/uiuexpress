@@ -40,3 +40,4 @@ const html = read("dist/index.html")
       "</script></body>",
   );
 fs.writeFileSync("UIU-Express.html", html);
+fs.writeFileSync("index.html", html);
