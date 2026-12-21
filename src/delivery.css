@@ -1,0 +1,960 @@
+.trackerNav,
+.dTracker
+  :is(
+    .dTitle,
+    .dRows,
+    .dSwitcher,
+    .dDirections,
+    .dTargets,
+    .dLower,
+    .dStatus,
+    .dStops button,
+    .dCourier,
+    .dLinkState,
+    .pinNote,
+    .dHint,
+    .dHeading p
+  ),
+.dTracker button,
+.dTracker a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.trackerNav {
+  font-size: 14px;
+  color: var(--orange);
+  min-height: 42px;
+}
+.trackerNav[aria-current] {
+  font-weight: 850;
+}
+.dTracker {
+  --fine: #6d6965;
+  --positive: #16754b;
+  --mint: #e7f7ee;
+  --ground: #f0ede6;
+  --street: #fff;
+  --roof: #f6ede4;
+  --block: #dfdad0;
+  --park: #e2efdb;
+  --building: #dcd1c4;
+  --leaf: #a6ca97;
+  --grass: #b0d6a6;
+  --water: #addbed;
+  --landmark: #64685d;
+  --fieldLabel: #345c3c;
+  --edge: 1px solid var(--border);
+  width: min(1120px, 100%);
+  margin: auto;
+}
+[data-theme="dark"] .dTracker {
+  --fine: #bcc5ce;
+  --positive: #71e6a3;
+  --mint: #153b32;
+  --ground: #293439;
+  --street: #44515a;
+  --block: #323f48;
+  --building: #44505b;
+  --roof: #36404a;
+  --park: #293f39;
+  --leaf: #436f57;
+  --water: #265574;
+  --grass: #355e4c;
+  --landmark: #e1e7ed;
+  --fieldLabel: #e0f8ed;
+}
+.dTracker small {
+  color: var(--fine);
+  font-size: 13px;
+}
+.dTracker button,
+.dTracker a {
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 42px;
+  text-decoration: none;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+}
+.dTracker button:focus-visible,
+.dTracker a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+.dTitle {
+  padding: 6px 0 18px;
+}
+.dTitle h1 {
+  font-size: clamp(26px, 3.2vw, 39px);
+  margin-left: 5px;
+  line-height: 1.14;
+}
+.dBack,
+.mapFocus {
+  width: 42px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: var(--edge);
+  background: var(--card);
+}
+.dLinkState {
+  font-size: 13px;
+  color: var(--positive);
+  font-weight: 700;
+  border-radius: 50px;
+  background: var(--mint);
+  margin-left: auto;
+  padding: 6px 12px;
+  white-space: nowrap;
+}
+.dLinkState i,
+.dStatus span {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.dLinkState.offline {
+  background: var(--soft);
+  color: var(--fine);
+}
+.dTracker .dRows {
+  gap: 12px;
+  overflow: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  padding: 2px 0 20px;
+}
+.dRows button {
+  min-width: 210px;
+  max-width: 288px;
+  border: var(--edge);
+  background: var(--card);
+  border-radius: 17px;
+  text-align: left;
+  padding: 11px 20px 11px 12px;
+  gap: 12px;
+  scroll-snap-align: start;
+  justify-content: flex-start;
+  flex: 1 0 auto;
+}
+.dRows button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--light);
+  box-shadow: 0 0 0 1px var(--accent) inset;
+}
+.dRows button img {
+  height: 48px;
+  width: 48px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.dRows span {
+  display: grid;
+  min-width: 0;
+}
+.dRows b {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 16px;
+  letter-spacing: -0.35px;
+}
+.dRows small {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.dRows button[aria-pressed="true"] small {
+  color: var(--orange);
+}
+.dGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(370px, 1fr);
+  align-items: stretch;
+  gap: 22px;
+}
+.dSurface,
+.dSummary {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: var(--edge);
+  border-radius: 24px;
+  background: var(--card);
+}
+.dSurface {
+  scroll-margin-top: 94px;
+}
+.dTracker .dSwitcher {
+  justify-content: space-between;
+  padding: 12px 16px;
+  gap: 4px;
+  border-bottom: var(--edge);
+}
+.dSwitcher > div {
+  display: flex;
+  background: var(--soft);
+  border-radius: 13px;
+  padding: 4px;
+}
+.dSwitcher button {
+  padding: 0 15px;
+  min-height: 36px;
+  border-radius: 10px;
+  white-space: nowrap;
+  color: var(--fine);
+}
+.dSwitcher button[aria-pressed="true"] {
+  background: var(--card);
+  box-shadow: 0 1px 6px #221a131a;
+  color: var(--orange);
+}
+.dTracker .dDirections {
+  color: var(--orange);
+  min-width: 42px;
+  gap: 6px;
+}
+.dDrawing {
+  position: relative;
+  flex: 1;
+  min-height: 365px;
+  background: var(--ground);
+}
+.dDrawing > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.dPin {
+  filter: drop-shadow(0 3px 4px #39261135);
+}
+.trackerHalo {
+  animation: pingTrip 2s ease-in-out infinite;
+}
+@keyframes pingTrip {
+  0%,
+  100% {
+    opacity: 0.25;
+    r: 33px;
+  }
+  50% {
+    opacity: 0.06;
+    r: 49px;
+  }
+}
+.dTracker .mapFocus {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  box-shadow: 0 2px 10px #24170920;
+}
+.mapLegend {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  font-size: 12px;
+  color: var(--fine);
+  font-weight: 700;
+  background: var(--paper);
+  padding: 3px 10px;
+  border-radius: 8px;
+  opacity: 0.93;
+}
+.dGoogle {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.dGoogle iframe {
+  width: 100%;
+  border: 0;
+  min-height: 245px;
+  flex: 1;
+  background: var(--soft);
+  color-scheme: light;
+}
+.dTracker .dTargets {
+  padding: 4px 14px;
+  gap: 4px;
+}
+.dTargets button {
+  color: var(--fine);
+  padding: 0 12px;
+  border-radius: 12px;
+  min-height: 38px;
+}
+.dTargets button:last-child {
+  margin-left: auto;
+}
+.dTargets button[aria-pressed="true"] {
+  color: var(--orange);
+  background: var(--light);
+}
+.dTracker .pinNote {
+  font-size: 13px;
+  padding: 0 18px;
+  color: var(--fine);
+  justify-content: space-between;
+  gap: 3px;
+}
+.dTracker .pinNote a {
+  gap: 4px;
+  color: var(--orange);
+}
+.mapOffline {
+  padding: 48px;
+  min-height: 252px;
+  flex: 1;
+  display: grid;
+  align-content: center;
+  text-align: center;
+  justify-items: center;
+  gap: 10px;
+  background: var(--soft);
+}
+.dSummary {
+  padding: 26px 25px 10px;
+  box-shadow: 0 5px 22px #48230908;
+}
+.dTracker .dStatus {
+  color: var(--orange);
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: -0.2px;
+}
+.dHeading h2 {
+  font-size: clamp(28px, 2.55vw, 37px);
+  margin: 6px 0;
+  letter-spacing: -0.05em;
+}
+.dTracker .dHeading p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--fine);
+  gap: 6px;
+}
+.dSteps {
+  display: flex;
+  list-style: none;
+  margin: 24px -12px 20px;
+  padding: 0;
+}
+.dSteps li {
+  width: 25%;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: -0.1px;
+  position: relative;
+  display: grid;
+  gap: 7px;
+  justify-items: center;
+  color: var(--fine);
+  isolation: isolate;
+}
+.dSteps li:not(:last-child):after {
+  content: "";
+  z-index: -1;
+  border-top: 2px dashed var(--border);
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  top: 19px;
+}
+.dSteps li.reached:after {
+  border-top: 2px solid var(--accent);
+}
+.dSteps span {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  box-shadow: 0 0 0 4px var(--card);
+}
+.dSteps li.reached span {
+  color: var(--orange);
+  background: var(--light);
+}
+.dSteps li.current {
+  color: var(--orange);
+  font-weight: 800;
+}
+.dSteps li.current span {
+  background: #cc4b00;
+  color: white;
+  box-shadow: 0 0 0 4px var(--light);
+}
+.dStops {
+  border-top: var(--edge);
+  margin: 0 0 12px;
+  padding-top: 10px;
+  position: relative;
+}
+.dTracker .dStops button {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  gap: 14px;
+  min-height: 57px;
+}
+.dStops button > span {
+  display: grid;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.dStops b {
+  font-size: 15px;
+}
+.dStops button svg:first-child {
+  color: var(--orange);
+}
+.dStops button svg:last-child {
+  margin-left: auto;
+  color: var(--fine);
+}
+.dStops:after {
+  content: "";
+  height: 21px;
+  position: absolute;
+  top: calc(50% - 5px);
+  left: 9px;
+  border-left: 1.5px dashed var(--accent);
+}
+.dTracker .dCourier {
+  background: var(--light);
+  padding: 12px;
+  gap: 11px;
+  border-radius: 16px;
+  margin-top: auto;
+}
+.dCourier > div:not(.runnerLetter) {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+}
+.dCourier strong {
+  font-size: 15px;
+}
+.dCourier img,
+.runnerLetter,
+.faceSample {
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  object-fit: cover;
+}
+.faceSample {
+  background: url("./rider.webp") 82% 9%/530% auto no-repeat;
+}
+.faceSample.secondFace {
+  background-image: url("./friends.webp");
+  background-position: 92% 16%;
+  background-size: 455% auto;
+}
+.runnerLetter {
+  display: grid;
+  place-items: center;
+  background: var(--card);
+  color: var(--orange);
+  font-size: 20px;
+  font-weight: 800;
+}
+.dTracker .dChat {
+  margin-left: auto;
+  padding: 0 13px;
+  background: var(--card);
+  color: var(--orange);
+  border-radius: 26px;
+  gap: 5px;
+}
+.dTracker .dLower {
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.dLower button {
+  font-size: 14px;
+}
+.dLower button:last-child {
+  color: var(--orange);
+}
+.dTracker .dHint {
+  font-size: 13px;
+  color: var(--fine);
+  margin: 14px 0 0;
+  justify-content: center;
+  text-align: center;
+}
+.sampleThread {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  max-height: 45dvh;
+  overflow: auto;
+}
+@media (min-width: 880px) and (max-width: 1140px) {
+  .trackerNav span {
+    display: none;
+  }
+  nav {
+    gap: 12px;
+  }
+  .location {
+    max-width: 205px;
+  }
+  .dGrid {
+    gap: 14px;
+  }
+  .dSummary {
+    padding-inline: 18px;
+  }
+  .dSwitcher button {
+    padding: 0 10px;
+  }
+  .dDirections span {
+    display: none;
+  }
+}
+@media (max-width: 879px) {
+  .dTracker {
+    max-width: 670px;
+  }
+  .dGrid {
+    display: block;
+  }
+  .dSurface {
+    border-radius: 21px 21px 0 0;
+    border-bottom: 0;
+  }
+  .dDrawing {
+    min-height: 0;
+    height: clamp(212px, min(64vw, 29svh), 405px);
+    flex: none;
+  }
+  .dSummary {
+    border-radius: 0 0 21px 21px;
+    padding: 18px 22px 6px;
+  }
+  .dHeading {
+    text-align: center;
+  }
+  .dHeading .dStatus,
+  .dHeading p {
+    justify-content: center;
+  }
+  .dSteps {
+    margin: 18px -6px 13px;
+  }
+  .dSteps li {
+    font-size: 13px;
+  }
+  .dTracker .dStops {
+    order: 2;
+    border-top: 0;
+    margin-bottom: 0;
+  }
+  .dTracker .dLower {
+    order: 3;
+  }
+  .dTracker .dStops {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .dStops:after,
+  .dStops button svg:last-child {
+    display: none;
+  }
+  .dTracker .dStops button {
+    gap: 8px;
+    align-items: flex-start;
+    min-height: 40px;
+  }
+  .dStops button svg:first-child {
+    margin-top: 4px;
+  }
+  .dTracker .dSwitcher {
+    padding: 8px 13px;
+  }
+  .dTracker .dRows {
+    padding: 0 0 14px;
+    gap: 9px;
+    scrollbar-width: none;
+  }
+  .dRows button {
+    padding: 8px 13px 8px 8px;
+    min-width: 166px;
+    gap: 9px;
+  }
+  .dRows button img {
+    height: 40px;
+    width: 40px;
+  }
+  .dRows b {
+    font-size: 14px;
+  }
+  .dTitle h1 {
+    font-size: 30px;
+  }
+  .dTitle {
+    padding: 0 0 14px;
+  }
+}
+@media (max-width: 620px) {
+  .trackerNav {
+    display: none;
+  }
+  .dTracker {
+    padding: 0 0 20px;
+  }
+  .dTracker .dBack {
+    width: 36px;
+    min-height: 36px;
+  }
+  .dTitle h1 {
+    font-size: clamp(20px, 6vw, 28px);
+    margin: 0;
+  }
+  .dTitle {
+    gap: 7px;
+    padding-bottom: 12px;
+  }
+  .dTracker .dLinkState {
+    font-size: 11px;
+    gap: 5px;
+    padding: 6px 8px;
+  }
+  .dLinkState i {
+    height: 6px;
+    width: 6px;
+  }
+  .dSurface {
+    scroll-margin-top: 72px;
+  }
+  .dSummary {
+    padding: 14px 13px 5px;
+  }
+  .dTracker .dSwitcher {
+    padding: 5px 8px;
+  }
+  .dSwitcher > div {
+    flex: 1;
+  }
+  .dSwitcher button {
+    flex: 1;
+    font-size: 13px;
+    min-height: 36px;
+    padding: 0 6px;
+    gap: 5px;
+  }
+  .dDirections span {
+    display: none;
+  }
+  .dTracker .dDirections {
+    border-radius: 12px;
+    background: var(--light);
+    min-height: 40px;
+    min-width: 40px;
+  }
+  .dHeading h2 {
+    font-size: 27px;
+    margin: 3px 0;
+  }
+  .dTracker .dStatus {
+    font-size: 14px;
+  }
+  .dTracker .dHeading p {
+    font-size: 13px;
+  }
+  .dSteps {
+    margin: 16px -8px 12px;
+  }
+  .dSteps span {
+    width: 35px;
+    height: 35px;
+  }
+  .dSteps span svg {
+    width: 18px;
+  }
+  .dSteps li {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .dSteps li:not(:last-child):after {
+    top: 17px;
+  }
+  .dStops b {
+    font-size: 13px;
+  }
+  .dTracker small {
+    font-size: 12px;
+  }
+  .dTracker .dStops {
+    gap: 8px;
+    padding-top: 15px;
+    margin-bottom: 0;
+  }
+  .dStops button svg:first-child {
+    width: 16px;
+  }
+  .dTracker .dCourier {
+    padding: 9px 10px;
+  }
+  .dTracker .dLower {
+    margin-top: 4px;
+  }
+  .dTracker .dLower button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .dTracker .dTargets {
+    padding: 4px 9px;
+    gap: 2px;
+  }
+  .dTargets button {
+    font-size: 13px;
+    padding: 0 9px;
+  }
+  .dTracker .pinNote {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .dTracker .pinNote a {
+    font-size: 12px;
+  }
+  .mapLegend {
+    font-size: 10px;
+    left: 7px;
+    bottom: 7px;
+    padding: 3px 6px;
+  }
+  .dTracker .mapFocus {
+    bottom: 7px;
+    right: 7px;
+    min-height: 38px;
+    width: 38px;
+  }
+  .mobile button {
+    min-height: 44px;
+    min-width: 48px;
+  }
+  main {
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 370px) {
+  .dSwitcher button svg,
+  .dTracker .dChat span,
+  .dBack + h1 + .dLinkState i {
+    display: none;
+  }
+  .dTracker .dChat {
+    padding: 0;
+    min-width: 42px;
+  }
+  .dTracker .dLinkState {
+    font-size: 10px;
+  }
+  .dTitle {
+    gap: 6px;
+  }
+  .dTracker .dBack {
+    width: 30px;
+    min-height: 30px;
+  }
+  .dSteps li {
+    font-size: 10.5px;
+  }
+  .dTracker .dLower button {
+    font-size: 12px;
+  }
+  .dTracker .dStops button {
+    gap: 4px;
+  }
+  .dTracker .dTargets button {
+    padding-inline: 6px;
+  }
+  .dTracker .pinNote {
+    font-size: 11px;
+  }
+  .dTracker .pinNote a {
+    font-size: 11px;
+  }
+  .trackerNav {
+    display: none;
+  }
+  nav {
+    gap: 4px;
+  }
+  nav .roles {
+    max-width: 48px;
+  }
+}
+
+/* Keep the courier controls in reach, including on shorter displays. */
+@media (min-width: 881px) and (max-width: 1050px) {
+  nav .login {
+    display: none;
+  }
+  nav .roles,
+  nav .location {
+    white-space: nowrap;
+  }
+  nav .location {
+    max-width: 185px;
+  }
+  nav .location span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+@media (min-width: 621px) and (max-width: 879px) {
+  .dDrawing {
+    height: clamp(296px, 44vw, 390px);
+  }
+}
+@media (max-width: 620px) {
+  .dRows button {
+    max-width: 185px;
+  }
+  .dTracker .dRows {
+    scroll-padding-inline: 2px;
+  }
+  .dTracker .dCourier {
+    padding: 8px 11px;
+  }
+  .dTracker .dCourier img,
+  .runnerLetter,
+  .faceSample {
+    height: 42px;
+    width: 42px;
+  }
+  .dTracker .dCourier strong {
+    font-size: 14px;
+  }
+  .dStops button > span {
+    line-height: 1.45;
+  }
+  .dSteps li {
+    font-size: 12px;
+  }
+  .dTracker .dDirections {
+    min-height: 42px;
+    min-width: 42px;
+  }
+  .dTracker .dSwitcher button {
+    min-height: 38px;
+  }
+  .dTracker .dDrawing .mapFocus {
+    width: 40px;
+    min-height: 40px;
+  }
+  .dTracker .dGoogle iframe {
+    min-height: 220px;
+  }
+  body:has(.shade) {
+    overflow: hidden;
+  }
+  .shade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sheet {
+    max-height: calc(100dvh - 28px);
+    padding: 17px;
+  }
+  .sheet .flex input {
+    font-size: 16px;
+  }
+}
+@media (max-width: 370px) {
+  .dTracker .dSwitcher button {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+  .dTracker .dSwitcher > div {
+    min-width: 0;
+  }
+  .dTitle h1 {
+    font-size: clamp(18px, 6.1vw, 22px);
+  }
+  .dSteps li {
+    font-size: 11px;
+  }
+  .dTracker .dLower {
+    gap: 2px;
+  }
+  .dTracker .dLower button {
+    gap: 3px;
+  }
+  nav .roles {
+    display: none;
+  }
+}
+@media (max-width: 620px) and (max-height: 750px) {
+  main:has(.dTracker) {
+    padding-top: 7px;
+  }
+  .dTitle {
+    padding-bottom: 7px;
+  }
+  .dTracker .dRows {
+    padding-bottom: 9px;
+  }
+  .dTracker .dSummary {
+    padding-top: 10px;
+  }
+  .dHeading h2 {
+    font-size: 24px;
+  }
+  .dSteps {
+    margin-block: 11px 10px;
+  }
+  .dSteps li {
+    gap: 3px;
+  }
+  .dDrawing {
+    height: clamp(195px, 28svh, 214px);
+  }
+  .dTracker .dSwitcher {
+    padding-block: 3px;
+  }
+}
+@media (max-width: 620px) {
+  .dTracker .dGridGoogle iframe {
+    min-height: 202px;
+  }
+  .dGridGoogle .dSummary {
+    padding-top: 9px;
+  }
+  .dGridGoogle .dSteps {
+    margin-block: 11px 9px;
+  }
+  .dGridGoogle .dHeading h2 {
+    font-size: 24px;
+    margin-block: 2px;
+  }
+  .dGridGoogle .dSteps li {
+    gap: 4px;
+  }
+  .dGridGoogle .pinNote a {
+    min-height: 37px;
+  }
+  .dTracker .dGridGoogle .dTargets {
+    padding-block: 2px;
+  }
+  .dRows button {
+    max-width: 205px;
+  }
+}

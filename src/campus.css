@@ -1,0 +1,80 @@
+.campus {
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+}
+.campus > svg {
+  display: block;
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid #dce4d8;
+}
+.campus strong svg {
+  color: #bf4800;
+}
+.campus b {
+  font-size: 12px;
+  color: #216048;
+  text-align: right;
+}
+.campus small {
+  font-size: 12px;
+}
+.campus input {
+  padding: 0;
+  accent-color: #bf4800;
+}
+.mapPin {
+  cursor: pointer;
+}
+.mapPin:hover rect,
+.mapPin:focus rect {
+  stroke: #fc8f25;
+  stroke-width: 3;
+}
+.journey {
+  font-weight: 700;
+  color: #ac4400;
+}
+.journey span:last-child {
+  color: #10694c;
+}
+.mapFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.mapFields label {
+  margin: 0;
+  min-width: 0;
+}
+.mapFields select {
+  font-size: 14px;
+  padding: 9px 5px;
+}
+.mapBtn {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ae4300;
+}
+.sheet:has(.campus) {
+  width: min(535px, 100%);
+}
+@media (max-width: 1120px) {
+  .mapBtn span {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  .mapBtn {
+    display: none;
+  }
+  .sheet:has(.campus) {
+    padding: 15px;
+  }
+  .campus {
+    font-size: 13px;
+  }
+}

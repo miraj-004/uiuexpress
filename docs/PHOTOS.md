@@ -1,0 +1,28 @@
+# Illustrative menu photography
+
+These images were located via web image search. They illustrate dish types and are not authenticated photographs of UIU outlets. The linked publishers retain their respective rights. Verify reuse permissions or substitute owned photos before public distribution.
+
+- [biryani](https://www.snapcalorie.com/nutrition/pakistani_bhiriyani_rice_nutrition.html) · [Image](https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/pakistani_bhiriyani_rice.jpg)
+- [curry](https://www.banglarrannaghor.com/post/this-best-bangladeshi-beef-curry-recipe-rich-tender-and-unforgettable) · [Image](https://static.wixstatic.com/media/05c508_0c825f7911514f44802dbab3c551c3fd~mv2.jpg/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/05c508_0c825f7911514f44802dbab3c551c3fd~mv2.jpg)
+- [burger](https://jernejkitchen.com/recipes/crispy-chicken-burger) · [Image](https://jernejkitchen.com/sites/default/files/chicken-burger-02-jernejkitchen.jpg)
+- [coffee](https://www.canteen.com/craft-coffee-and-tea/) · [Image](https://www.canteen.com/wp-content/uploads/Tradecraft-Cappuccino-Latte-Art.png)
+- [momo](https://www.snapcalorie.com/nutrition/chicken_steam_momo_nutrition.html) · [Image](https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_steam_momo.jpg)
+- [snacks](https://www.snapcalorie.com/nutrition/shingara_nutrition.html) · [Image](https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/shingara.jpg)
+- [tea](https://bangla.aajtak.in/visualstories/lifestyle/how-to-make-thick-strong-milk-tea-bengali-style-prb-78403-27-11-2023) · [Image](https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2023/10/tea1.jpg?size=%2A%3A900)
+- [dessert](https://www.jagran.com/lifestyle/food-news-janmashtami-2024-offer-shahi-phirni-to-laddu-gopal-on-janmashtami-prepare-it-in-minutes-with-this-recipe-23783146.html) · [Image](https://www.jagranimages.com/images/newimg/23082024/janmashtami%20kab%20hai.jpg)
+- [rice](https://www.foodpanda.com.bd/restaurant/ac5v/fresh-food-corner-ac5v) · [Image](https://images.deliveryhero.io/image/fd-bd/products/5618057.jpg?width=%25s)
+- [chicken](https://recipesfiber.com/outback-steakhouse-bloomin-fried-chicken/) · [Image](https://recipesfiber.com/wp-content/uploads/2024/11/outback-steakhouse-bloomin-fried-chicken-1.jpg)
+- [fish](https://bengalibigfish.com/) · [Image](https://bengalibigfish.com/machjhol.png)
+- [bread](https://www.deevaandfood.com/post/south-asian-breads/) · [Image](https://res.cloudinary.com/dqb9gjl6w/image/upload/w_1200%2Cc_limit%2Cq_auto%3Abest%2Cf_auto/Paratha_2_zwnxkp)
+- [sandwich](https://www.sharpblades.co.uk/es/blogs/recipes/ultimate-club-sandwich-recipe) · [Image](https://cdn.shopify.com/s/files/1/0851/3955/4638/files/Classic_triple-decker_Club_Sandwich_sliced_and_served_with_pickles.webp?v=1749719424)
+- [juice](https://center-zolushka.ru/recepty-limonada-dlya-detey) · [Image](https://static.tildacdn.com/tild3465-3933-4466-b934-613831353561/5.jpeg)
+- [khichuri](https://www.snapcalorie.com/nutrition/chicken_bhuna_khichuri_nutrition.html) · [Image](https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_bhuna_khichuri.jpg)
+- [brownie](https://www.wisdomlib.org/es/recipes/brownies-53761) · [Image](https://www.wisdomlib.org/uploads/recipes/brownies-6254.jpg)
+- [pasta](https://www.anvar.kz/stock/advertising/recepty/tauy-eti-osyl-an-khosh-iisti-pasta-aromatnaya-pasta-s-kuritsey/) · [Image](https://www.anvar.kz/upload/iblock/c3e/upwkzwe4siivow7gbzh5jduf53t62ozw/ChatGPT-Image-21-maya-2026-g._-15_17_09.png)
+- [roll](https://www.snapcalorie.com/nutrition/vegetables_lumpia_nutrition.html) · [Image](https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/vegetables_lumpia.jpg)
+- [shawarma](https://www.enjoy-shawarma.com/menu?menu=dinner-menu) · [Image](https://static.wixstatic.com/media/53b8b5_ae37fa3432f143b0bc870e9d3469a9a5~mv2.jpg)
+- [coldcoffee](https://www.underpressurecoffee.com/) · [Image](https://image-cdn.chowlyinc.com/650%2Cfit/https%3A%2F%2Fitems-images-production.s3.us-west-2.amazonaws.com%2Ffiles%2F51dda6674eb6354462bf6639db75d57ea7cd4fb1%2Foriginal.jpeg)
+- [dal](https://satyori.com/recipes/masoor-dal-tadka/) · [Image](https://ztecmdkhtsgzcpxirixk.supabase.co/storage/v1/object/public/entity-images/recipes/masoor-dal-tadka.webp)
+- [cake](https://www.whitakerschocolates.com/blogs/blog/easy-chocolate-fudge-cake-recipe-uk) · [Image](https://cdn.shopify.com/s/files/1/0685/6343/5733/files/Slice_of_Fudge_Cake.jpg?v=1780477290)
+- [vegetables](https://itsonly.recipes/view/mediterranean-cucumber-salad-with-chickpeas) · [Image](https://itsonly.recipes/images/recipeimages/mediterranean-cucumber-salad-with-chickpeas.webp)
+- [water](https://www.wltx.com/article/news/health/micro-nanoplastics-bottled-water/101-6d75d06a-eafc-4fd9-8095-1cb4549b32a9) · [Image](https://media.wltx.com/assets/WVEC/images/f63b32d1-0555-4511-9483-056c1c5fa8ab/f63b32d1-0555-4511-9483-056c1c5fa8ab_1920x1080.jpg)
